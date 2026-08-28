@@ -1,5 +1,7 @@
+
+
 # qichezhijia-crawl
-### 这是一个python爬虫项目， 目前有两个：</br>
+### 这是一个python爬虫项目， 目前有多个：</br>
 + 1.爬取汽车之家的车型图片数据，代码在qichezhijia_car.py，使用的是正则表达式方法
 + 2.爬取新浪汽车的车型图片数据，代码在sina_car.py，使用的是xpath方法
 
